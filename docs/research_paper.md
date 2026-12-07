@@ -1,6 +1,8 @@
 # FloorplanQA: Probing Spatial Reasoning in Vision-Language Models Through Architectural Inference
 
-**Status**: Complete Benchmark with VLM Evaluation Results
+**Historical draft**
+
+This document preserves earlier analyses and combines results from different dataset snapshots. For the committed 1.2.0 counts, split definitions, and reconciled results, see the [reproduction guide](reproduction_guide.md) and [1.2.0 results](../results/floorplanqa-v1.2.0.md).
 
 ---
 
